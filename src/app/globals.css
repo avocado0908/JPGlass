@@ -30,9 +30,9 @@
 }
 @media (max-width:760px){
   .nav-branding{gap:6px}
-  .nav-branding .brand-logo{width:clamp(94px,30vw,138px)}
+  .nav-branding .brand-logo{width:clamp(82px,24vw,110px)}
   .nav-division{padding-left:6px}
-  .nav-division-logo{width:clamp(90px,28vw,120px)}
+  .nav-division-logo{width:clamp(80px,23vw,100px)}
   .menu-toggle{flex:none}
 }
 .footer-detail{display:flex;align-items:center;gap:9px;max-width:100%;margin-top:13px;color:#dfe7f0;font-size:11px;overflow-wrap:anywhere}.footer-detail svg{flex:none;color:#9bbcff}.footer-detail:hover,.contact-aside-detail[href]:hover{color:#8ab0ff}.contact-aside-detail[href]{text-decoration:none}.contact-aside-detail span{overflow-wrap:anywhere}
