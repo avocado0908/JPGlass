@@ -17,20 +17,22 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 .brand{gap:0}.brand-logo{display:block;width:188px;height:auto}.brand-light .brand-logo{filter:brightness(0) invert(1)}
 .nav-branding{display:flex;flex:none;align-items:center;gap:12px}
+.nav-branding .brand{min-height:44px}
+.nav-branding .brand-logo{width:160px}
 .nav-division{display:grid;justify-items:center;gap:4px;padding-left:14px;border-left:1px solid var(--line);color:var(--muted);font-size:10px;font-weight:600;line-height:1.2}
-.nav-division-logo{display:block;width:144px;height:auto}
+.nav-division-logo{display:block;width:124px;height:auto}
 @media (760px < width <= 1000px){
   .nav-branding{gap:8px}
-  .nav-branding .brand-logo{width:152px}
+  .nav-branding .brand-logo{width:132px}
   .nav-division{padding-left:8px}
-  .nav-division-logo{width:120px}
+  .nav-division-logo{width:104px}
   .desktop-nav{gap:16px;margin-right:16px}
 }
 @media (max-width:760px){
   .nav-branding{gap:6px}
-  .nav-branding .brand-logo{width:clamp(104px,35vw,160px)}
+  .nav-branding .brand-logo{width:clamp(94px,30vw,138px)}
   .nav-division{padding-left:6px}
-  .nav-division-logo{width:clamp(98px,32vw,140px)}
+  .nav-division-logo{width:clamp(90px,28vw,120px)}
   .menu-toggle{flex:none}
 }
 .footer-detail{display:flex;align-items:center;gap:9px;max-width:100%;margin-top:13px;color:#dfe7f0;font-size:11px;overflow-wrap:anywhere}.footer-detail svg{flex:none;color:#9bbcff}.footer-detail:hover,.contact-aside-detail[href]:hover{color:#8ab0ff}.contact-aside-detail[href]{text-decoration:none}.contact-aside-detail span{overflow-wrap:anywhere}
