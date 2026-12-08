@@ -16,6 +16,23 @@
 @media(max-width:420px){.wrap,.nav-shell{width:calc(100% - 34px)}.brand-mark{font-size:28px}.hero h1{font-size:52px}.hero-actions{align-items:flex-start;flex-direction:column}.hero-actions .button{width:100%}.hero-photo{min-height:235px}.section-heading h2,.about-copy h2{font-size:34px}.gallery-grid,.gallery-page-grid{grid-template-rows:200px 150px;gap:11px}.gallery-caption span:first-child{font-size:10px}.gallery-caption span:last-child{font-size:9px}.about-image{min-height:270px}.footer-main{grid-template-columns:1fr 1fr;gap:30px 14px}.footer-contact{grid-column:1/-1}.footer-bottom{font-size:8px}.form-card{padding:23px 16px}.form-grid{grid-template-columns:1fr}.field-full{grid-column:auto}.form-submit .button{width:100%}.file-picker{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 .brand{gap:0}.brand-logo{display:block;width:188px;height:auto}.brand-light .brand-logo{filter:brightness(0) invert(1)}
+.nav-branding{display:flex;flex:none;align-items:center;gap:12px}
+.nav-division{display:grid;justify-items:center;gap:4px;padding-left:14px;border-left:1px solid var(--line);color:var(--muted);font-size:10px;font-weight:600;line-height:1.2}
+.nav-division-logo{display:block;width:144px;height:auto}
+@media (760px < width <= 1000px){
+  .nav-branding{gap:8px}
+  .nav-branding .brand-logo{width:152px}
+  .nav-division{padding-left:8px}
+  .nav-division-logo{width:120px}
+  .desktop-nav{gap:16px;margin-right:16px}
+}
+@media (max-width:760px){
+  .nav-branding{gap:6px}
+  .nav-branding .brand-logo{width:clamp(104px,35vw,160px)}
+  .nav-division{padding-left:6px}
+  .nav-division-logo{width:clamp(98px,32vw,140px)}
+  .menu-toggle{flex:none}
+}
 .footer-detail{display:flex;align-items:center;gap:9px;max-width:100%;margin-top:13px;color:#dfe7f0;font-size:11px;overflow-wrap:anywhere}.footer-detail svg{flex:none;color:#9bbcff}.footer-detail:hover,.contact-aside-detail[href]:hover{color:#8ab0ff}.contact-aside-detail[href]{text-decoration:none}.contact-aside-detail span{overflow-wrap:anywhere}
 
 /* Full-bleed, cross-fading homepage hero slideshow. */

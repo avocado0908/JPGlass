@@ -68,16 +68,29 @@ export default function Navbar() {
   return (
     <header className="site-header" ref={headerRef}>
       <nav className="nav-shell" aria-label="Main navigation">
-        <Link href="/" className="brand" aria-label="JP Glass Balustrades home">
-          <Image
-            className="brand-logo"
-            src="/images/jp-glass-logo.png"
-            alt="JP Glass Balustrades"
-            width={2172}
-            height={724}
-            priority
-          />
-        </Link>
+        <div className="nav-branding">
+          <Link href="/" className="brand" aria-label="JP Glass Balustrades home" onClick={closeMenus}>
+            <Image
+              className="brand-logo"
+              src="/images/jp-glass-logo.png"
+              alt="JP Glass Balustrades"
+              width={2172}
+              height={724}
+              priority
+            />
+          </Link>
+          <div className="nav-division">
+            <Image
+              className="nav-division-logo"
+              src="/images/any-glass-aluminium-logo.webp"
+              alt="Any Glass Aluminium"
+              width={432}
+              height={66}
+              unoptimized
+            />
+            <span>Part of JP Glass</span>
+          </div>
+        </div>
 
         <div className="desktop-nav">
           <Link href="/">Home</Link>
